@@ -163,4 +163,33 @@ Covers Authentication, Authorization, Course Management, Enrollment, Test Manage
 cd client
 npm test
 ```
-Covers form validation and role-based registration UI (**2/2 tests passing**).
+Covers form validation and role-based registration UI (**2/2 tests passing**). See [docs/TEST_RESULTS.md](docs/TEST_RESULTS.md) for the full test matrix.
+
+---
+
+## 11. Application Screenshots
+
+Full gallery available in [docs/screenshots/README.md](docs/screenshots/README.md).
+
+### Authentication
+| Login | Register |
+|---|---|
+| ![Login](docs/screenshots/login.png) | ![Register](docs/screenshots/register.png) |
+
+### Admin Flow
+| Admin Dashboard | Manage Courses |
+|---|---|
+| ![Admin Dashboard](docs/screenshots/admin-dashboard.png) | ![Manage Courses](docs/screenshots/admin-courses.png) |
+
+| Enrolled Students | Manage Tests | Create Test |
+|---|---|---|
+| ![Course Students](docs/screenshots/admin-course-students.png) | ![Course Tests](docs/screenshots/admin-course-tests.png) | ![Create Test](docs/screenshots/admin-create-test.png) |
+
+### Student Flow
+| Student Dashboard | Browse Courses | Course Details |
+|---|---|---|
+| ![Student Dashboard](docs/screenshots/student-dashboard.png) | ![Browse Courses](docs/screenshots/student-courses.png) | ![Course Details](docs/screenshots/student-course-page.png) |
+
+| Online Test Runner | Test History |
+|---|---|
+| ![Take Test](docs/screenshots/student-test-page.png) | ![Test History](docs/screenshots/student-test-history.png) |
